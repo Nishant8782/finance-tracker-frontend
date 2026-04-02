@@ -1,0 +1,64 @@
+# Node modules
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+
+# React Native
+android/app/build/
+android/build/
+ios/build/
+
+# iOS
+ios/Pods/
+*.xcworkspace
+*.xcuserdata
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+
+# Android
+android/.gradle/
+android/local.properties
+*.keystore
+*.jks
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables 🔥
+.env
+.env.*
+!.env.example
+
+# Cache
+.cache/
+metro-cache/
+.expo-packager-cache-*
+.expo-metro-cache-*
+
+# Testing
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary
+tmp/
+temp/
+
+# Optional (agar assets generate ho rahe ho)
+assets/*.psd
+assets/*.ai
